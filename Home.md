@@ -1,6 +1,7 @@
 ## Requirements
 * Java 1.6
 * RXTX
+* OpenGL 2.0
 
 ## Usage
 ### Commandline arguments
