@@ -1,4 +1,4 @@
-![screenshot](https://github.com/cody82/grblgui/raw/master/grblgui.png)
+![screenshot](/cody82/grblgui/raw/master/grblgui.jpg)
 
 ## Requirements
 * Java 1.6
